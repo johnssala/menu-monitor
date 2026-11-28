@@ -1,142 +1,223 @@
 [
   {
-    "id": "ak-caravan-road",
-    "name": "Caravan Road",
+    "id": "ak-tiffins-restaurant-lunch",
+    "name": "Tiffins Restaurant (Lunch)",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/caravan-road/menus/snack/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tiffins/menus/lunch/",
+    "added": [
+      "— Tamarind-braised Pork Belly",
+      "— Butternut Squash Soup",
+      "— Asado Beef Tenderloin*"
+    ],
+    "removed": []
+  },
+  {
+    "id": "ak-tiffins-restaurant-dinner",
+    "name": "Tiffins Restaurant (Dinner)",
+    "park": "Animal Kingdom",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tiffins/menus/dinner/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-creature-comforts",
-    "name": "Creature Comforts (Starbucks)",
+    "id": "ak-trek-snacks",
+    "name": "Trek Snacks",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/creature-comforts/menus/coffee-%E2%80%93-bakery/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/trek-snacks/menus/snack/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-drinkwallah",
-    "name": "Drinkwallah",
+    "id": "ak-tusker-house-restaurant-breakfast",
+    "name": "Tusker House Restaurant (Breakfast)",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/drinkwallah/menus/snack/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tusker-house-restaurant/menus/breakfast/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-flame-tree-barbecue",
-    "name": "Flame Tree Barbecue",
+    "id": "ak-tusker-house-restaurant-lunch",
+    "name": "Tusker House Restaurant (Lunch)",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/flame-tree-barbecue/menus/lunch-and-dinner/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tusker-house-restaurant/menus/lunch/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-harambe-fruit-market",
-    "name": "Harambe Fruit Market",
+    "id": "ak-tusker-house-restaurant-dinner",
+    "name": "Tusker House Restaurant (Dinner)",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/harambe-fruit-market/menus/snack/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tusker-house-restaurant/menus/dinner/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-harambe-market",
-    "name": "Harambe Market",
+    "id": "ak-warung-outpost",
+    "name": "Warung Outpost",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/harambe-market/menus/lunch-and-dinner/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/warung-outpost/menus/bar-%E2%80%93-lounge/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-isle-of-java-snack",
-    "name": "Isle of Java (Snack)",
+    "id": "ak-yak-and-yeti-local-food-cafes-breakfast",
+    "name": "Yak & Yeti Local Food Cafes (Breakfast)",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/isle-of-java/menus/snack/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-local-foods-cafe/menus/breakfast/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-kusafiri-coffee-shop-and-bakery-lunch-and-dinner",
-    "name": "Kusafiri Coffee Shop & Bakery (Lunch & Dinner)",
+    "id": "ak-yak-and-yeti-local-food-cafes-lunch-and-dinner",
+    "name": "Yak & Yeti Local Food Cafes (Lunch & Dinner)",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/kusafiri-coffee-shop-and-bakery/menus/lunch-and-dinner/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-local-foods-cafe/menus/lunch-and-dinner/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-mahindi",
-    "name": "Mahindi",
+    "id": "ak-yak-and-yeti-restaurant-lunch",
+    "name": "Yak & Yeti Restaurant (Lunch)",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/mahindi/menus/snack/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-restaurant/menus/lunch/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-nomad-lounge",
-    "name": "Nomad Lounge",
+    "id": "ak-yak-and-yeti-restaurant-dinner",
+    "name": "Yak & Yeti Restaurant (Dinner)",
     "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/nomad-lounge/menus/bar-%E2%80%93-lounge/",
+    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-restaurant/menus/dinner/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-pizzafari",
-    "name": "Pizzafari",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/pizzafari/menus/lunch-and-dinner/",
+    "id": "bb-arctic-expeditions",
+    "name": "Arctic Expeditions",
+    "park": "Blizzard Beach",
+    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/arctic-expeditions/menus/snack/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-pongu-pongu",
-    "name": "Pongu Pongu",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/pongu-pongu/menus/snack/",
+    "id": "bb-avalunch",
+    "name": "Avalunch",
+    "park": "Blizzard Beach",
+    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/avalunch/menus/snack/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-rainforest-cafe-breakfast",
-    "name": "Rainforest Cafe (Breakfast)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/rainforest-cafe-animal-kingdom/menus/breakfast/",
+    "id": "bb-cooling-hut-all-day",
+    "name": "Cooling Hut (All-Day)",
+    "park": "Blizzard Beach",
+    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/cooling-hut/menus/all-day/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-rainforest-cafe-lunch",
-    "name": "Rainforest Cafe (Lunch)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/rainforest-cafe-animal-kingdom/menus/lunch/",
+    "id": "bb-cooling-hut-snack",
+    "name": "Cooling Hut (Snack)",
+    "park": "Blizzard Beach",
+    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/cooling-hut/menus/snack/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-satuli-canteen-breakfast",
-    "name": "Satu'li Canteen (Breakfast)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/satuli-canteen/menus/breakfast/",
+    "id": "bb-i-c-expeditions",
+    "name": "I.C. Expeditions",
+    "park": "Blizzard Beach",
+    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/i-c-expeditions/menus/snack/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-satuli-canteen-lunch-and-dinner",
-    "name": "Satu'li Canteen (Lunch & Dinner)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/satuli-canteen/menus/lunch-and-dinner/",
+    "id": "bb-lottawatta-lodge-all-day",
+    "name": "Lottawatta Lodge (All-Day)",
+    "park": "Blizzard Beach",
+    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/lottawatta-lodge/menus/all-day/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-tamu-tamu-refreshments-breakfast",
-    "name": "Tamu Tamu Refreshments (Breakfast)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tamu-tamu-refreshments/menus/breakfast/",
+    "id": "bb-lottawatta-lodge-lunch-and-dinner",
+    "name": "Lottawatta Lodge (Lunch & Dinner)",
+    "park": "Blizzard Beach",
+    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/lottawatta-lodge/menus/lunch-and-dinner/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-tamu-tamu-refreshments-snack",
-    "name": "Tamu Tamu Refreshments (Snack)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tamu-tamu-refreshments/menus/snack/",
+    "id": "bb-warming-hut",
+    "name": "Warming Hut",
+    "park": "Blizzard Beach",
+    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/warming-hut/menus/snack/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "ak-terra-treats",
-    "name": "Terra Treats",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/terra-treats/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
+    "id": "dca-aunt-cass-cafe",
+    "name": "Aunt Cass Café",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/aunt-cass-cafe/menus/lunch-and-dinner/",
+    "added": [
+      "— Snowman Sourdough Bread",
+      "Christmas Tree Pull-apart Sourdough Bread",
+      "— Candy Cane Sourdough Bread",
+      "— Caramel Apple Bread Pudding",
+      "— Pumpkin Spice Sweet Cream Cold Brew"
+    ],
+    "removed": [
+      "— Chocolate-Raspberry Cold Brew",
+      "— Vampire Mickey-shaped Sourdough Bread",
+      "Snowman Sourdough Bread [Available starting November 13]",
+      "Christmas Tree Pull-apart Sourdough Bread [Available starting November 13]",
+      "Candy Cane Sourdough Bread [Available starting November 13]",
+      "Turkey Sourdough Bread [Available November 23 - 27]",
+      "— Taro Bread Pudding",
+      "Caramel Apple Bread Pudding [Available starting November 13]",
+      "Chocolate Japanese-Style Fluffy Cheesecake",
+      "Pumpkin Spice Sweet Cream Cold Brew [Available starting November 13]"
+    ]
   },
   {
-    "id": "ak-the-smiling-crocodile",
-    "name": "The Smiling Crocodile",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/smiling-crocodile/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
+    "id": "dca-award-wieners",
+    "name": "Award Wieners",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/award-wieners/menus/lunch-and-dinner/",
+    "added": [
+      "— Holiday Travel Tumbler",
+      "— Brewery X, Baja Breeze"
+    ],
+    "removed": [
+      "Holiday Travel Tumbler [Available starting November 13]",
+      "— Oktoberfest Dog",
+      "Brewery X, Baja Breeze [Available starting November 13]",
+      "— Route 30 Brewing Co., Oktoberfest Lager"
+    ]
+  },
+  {
+    "id": "dca-boardwalk-pizza-and-pasta",
+    "name": "Boardwalk Pizza & Pasta",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/boardwalk-pizza-pasta/menus/lunch-and-dinner/",
+    "added": [
+      "— Holiday Stainless Steel Tumbler",
+      "— Holiday Travel Tumbler",
+      "— Stitch Christmas Tree Sipper",
+      "— Toy Story Gingerbread House Bucket",
+      "— Holiday Train Bucket",
+      "— Holiday Ornament Glow Cube",
+      "— Italian Sausage Pesto Pizza-Slice",
+      "— Italian Sausage Pesto Pizza-Whole"
+    ],
+    "removed": [
+      "Holiday Stainless Steel Tumbler [Available starting November 13]",
+      "Holiday Travel Tumbler [Available starting November 13]",
+      "Stitch Christmas Tree Sipper [Available starting November 13]",
+      "Toy Story Gingerbread House Bucket [Available starting November 13]",
+      "Holiday Train Bucket [Available starting November 13]",
+      "Holiday Ornament Glow Cube [Available starting November 13]",
+      "— Anti Vampire Pizza - Slice",
+      "— Anti Vampire Pizza - Whole",
+      "Italian Sausage Pesto Pizza-Slice [Available starting November 13]",
+      "Italian Sausage Pesto Pizza-Whole [Available starting November 13]",
+      "— Caramel Apple Cheesecake"
+    ]
+  },
+  {
+    "id": "dca-carthay-circle-lounge-lunch",
+    "name": "Carthay Circle Lounge (Lunch)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-lounge/menus/lunch/",
+    "added": [
+      "— Harissa Jidori Chicken",
+      "— Farmers Market Greens"
+    ],
+    "removed": [
+      "— *Oven Roasted Jidori Chicken Breast"
+    ]
   }
 ]
