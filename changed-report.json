@@ -1,223 +1,183 @@
 [
   {
-    "id": "ak-tiffins-restaurant-lunch",
-    "name": "Tiffins Restaurant (Lunch)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tiffins/menus/lunch/",
-    "added": [
-      "— Tamarind-braised Pork Belly",
-      "— Butternut Squash Soup",
-      "— Asado Beef Tenderloin*"
-    ],
-    "removed": []
-  },
-  {
-    "id": "ak-tiffins-restaurant-dinner",
-    "name": "Tiffins Restaurant (Dinner)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tiffins/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-trek-snacks",
-    "name": "Trek Snacks",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/trek-snacks/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-tusker-house-restaurant-breakfast",
-    "name": "Tusker House Restaurant (Breakfast)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tusker-house-restaurant/menus/breakfast/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-tusker-house-restaurant-lunch",
-    "name": "Tusker House Restaurant (Lunch)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tusker-house-restaurant/menus/lunch/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-tusker-house-restaurant-dinner",
-    "name": "Tusker House Restaurant (Dinner)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tusker-house-restaurant/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-warung-outpost",
-    "name": "Warung Outpost",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/warung-outpost/menus/bar-%E2%80%93-lounge/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-yak-and-yeti-local-food-cafes-breakfast",
-    "name": "Yak & Yeti Local Food Cafes (Breakfast)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-local-foods-cafe/menus/breakfast/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-yak-and-yeti-local-food-cafes-lunch-and-dinner",
-    "name": "Yak & Yeti Local Food Cafes (Lunch & Dinner)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-local-foods-cafe/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-yak-and-yeti-restaurant-lunch",
-    "name": "Yak & Yeti Restaurant (Lunch)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-restaurant/menus/lunch/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-yak-and-yeti-restaurant-dinner",
-    "name": "Yak & Yeti Restaurant (Dinner)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-restaurant/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-arctic-expeditions",
-    "name": "Arctic Expeditions",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/arctic-expeditions/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-avalunch",
-    "name": "Avalunch",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/avalunch/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-cooling-hut-all-day",
-    "name": "Cooling Hut (All-Day)",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/cooling-hut/menus/all-day/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-cooling-hut-snack",
-    "name": "Cooling Hut (Snack)",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/cooling-hut/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-i-c-expeditions",
-    "name": "I.C. Expeditions",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/i-c-expeditions/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-lottawatta-lodge-all-day",
-    "name": "Lottawatta Lodge (All-Day)",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/lottawatta-lodge/menus/all-day/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-lottawatta-lodge-lunch-and-dinner",
-    "name": "Lottawatta Lodge (Lunch & Dinner)",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/lottawatta-lodge/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-warming-hut",
-    "name": "Warming Hut",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/warming-hut/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "dca-aunt-cass-cafe",
-    "name": "Aunt Cass Café",
+    "id": "dca-carthay-circle-lounge-dinner",
+    "name": "Carthay Circle Lounge (Dinner)",
     "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/aunt-cass-cafe/menus/lunch-and-dinner/",
-    "added": [
-      "— Snowman Sourdough Bread",
-      "Christmas Tree Pull-apart Sourdough Bread",
-      "— Candy Cane Sourdough Bread",
-      "— Caramel Apple Bread Pudding",
-      "— Pumpkin Spice Sweet Cream Cold Brew"
-    ],
-    "removed": [
-      "— Chocolate-Raspberry Cold Brew",
-      "— Vampire Mickey-shaped Sourdough Bread",
-      "Snowman Sourdough Bread [Available starting November 13]",
-      "Christmas Tree Pull-apart Sourdough Bread [Available starting November 13]",
-      "Candy Cane Sourdough Bread [Available starting November 13]",
-      "Turkey Sourdough Bread [Available November 23 - 27]",
-      "— Taro Bread Pudding",
-      "Caramel Apple Bread Pudding [Available starting November 13]",
-      "Chocolate Japanese-Style Fluffy Cheesecake",
-      "Pumpkin Spice Sweet Cream Cold Brew [Available starting November 13]"
-    ]
-  },
-  {
-    "id": "dca-award-wieners",
-    "name": "Award Wieners",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/award-wieners/menus/lunch-and-dinner/",
-    "added": [
-      "— Holiday Travel Tumbler",
-      "— Brewery X, Baja Breeze"
-    ],
-    "removed": [
-      "Holiday Travel Tumbler [Available starting November 13]",
-      "— Oktoberfest Dog",
-      "Brewery X, Baja Breeze [Available starting November 13]",
-      "— Route 30 Brewing Co., Oktoberfest Lager"
-    ]
-  },
-  {
-    "id": "dca-boardwalk-pizza-and-pasta",
-    "name": "Boardwalk Pizza & Pasta",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/boardwalk-pizza-pasta/menus/lunch-and-dinner/",
-    "added": [
-      "— Holiday Stainless Steel Tumbler",
-      "— Holiday Travel Tumbler",
-      "— Stitch Christmas Tree Sipper",
-      "— Toy Story Gingerbread House Bucket",
-      "— Holiday Train Bucket",
-      "— Holiday Ornament Glow Cube",
-      "— Italian Sausage Pesto Pizza-Slice",
-      "— Italian Sausage Pesto Pizza-Whole"
-    ],
-    "removed": [
-      "Holiday Stainless Steel Tumbler [Available starting November 13]",
-      "Holiday Travel Tumbler [Available starting November 13]",
-      "Stitch Christmas Tree Sipper [Available starting November 13]",
-      "Toy Story Gingerbread House Bucket [Available starting November 13]",
-      "Holiday Train Bucket [Available starting November 13]",
-      "Holiday Ornament Glow Cube [Available starting November 13]",
-      "— Anti Vampire Pizza - Slice",
-      "— Anti Vampire Pizza - Whole",
-      "Italian Sausage Pesto Pizza-Slice [Available starting November 13]",
-      "Italian Sausage Pesto Pizza-Whole [Available starting November 13]",
-      "— Caramel Apple Cheesecake"
-    ]
-  },
-  {
-    "id": "dca-carthay-circle-lounge-lunch",
-    "name": "Carthay Circle Lounge (Lunch)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-lounge/menus/lunch/",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-lounge/menus/dinner/",
     "added": [
       "— Harissa Jidori Chicken",
       "— Farmers Market Greens"
     ],
     "removed": [
       "— *Oven Roasted Jidori Chicken Breast"
+    ]
+  },
+  {
+    "id": "dca-carthay-circle-restaurant",
+    "name": "Carthay Circle Restaurant",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-restaurant/menus/dinner/",
+    "added": [
+      "— *Citrus Cured Smoked Salmon",
+      "— Roasted Beets",
+      "— *Crispy Black Sesame Shrimp",
+      "— Poached Pear and Endive Salad",
+      "*Snake River Farms American Wagyu Picanha Steak",
+      "— Half Jidori Chicken",
+      "— *Day Boat Sustainable Fish",
+      "— Braised Australian Lamb Shank",
+      "— *Signature Thick Cut Pork Chop",
+      "— Porcini Mushroom Raviolis",
+      "White Cheddar Parker House Pull Apart Bread",
+      "— Brussels Sprouts"
+    ],
+    "removed": [
+      "— Blue Fin Tuna Crudo*",
+      "— Summer Watermelon Habanero Aguachile",
+      "— Tempura Fried Shrimps",
+      "— Seasonal Stone Fruit & Tomato Salad",
+      "— Grilled American Wagyu Picanha",
+      "— “Tamarind-Adobo” Half Chicken",
+      "— Sustainable Fish of the Day*",
+      "— Lamb Shawarma Cutlets",
+      "— Signature Thick Cut Pork Chop*",
+      "Tagliolini Pasta Tossed with a Poblano Pesto",
+      "White Cheddar Parker House Rolls",
+      "— Roasted Broccolini",
+      "— Crunchy Chicken Tacos"
+    ]
+  },
+  {
+    "id": "dca-clarabelles-hand-scooped-ice-cream-breakfast",
+    "name": "Clarabelle's Hand-Scooped Ice Cream (Breakfast)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/clarabelles-hand-scooped-ice-cream/menus/breakfast/",
+    "added": [],
+    "removed": [
+      "— Frozen Banoffee Banana"
+    ]
+  },
+  {
+    "id": "dca-clarabelles-hand-scooped-ice-cream-snack",
+    "name": "Clarabelle's Hand-Scooped Ice Cream (Snack)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/clarabelles-hand-scooped-ice-cream/menus/snack/",
+    "added": [],
+    "removed": [
+      "— Frozen Banoffee Banana"
+    ]
+  },
+  {
+    "id": "dca-cozy-cone-motel",
+    "name": "Cozy Cone Motel",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/cozy-cone-motel/menus/snack/",
+    "added": [],
+    "removed": [
+      "— Tarantula Hill Liquid Hazy Candy IPA"
+    ]
+  },
+  {
+    "id": "dca-fiddler-fifer-and-practical-cafe-breakfast",
+    "name": "Fiddler, Fifer & Practical Cafe - Starbucks (Breakfast)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/fiddler-fifer-and-practical-cafe/menus/breakfast/",
+    "added": [],
+    "removed": [
+      "— Impossible™ Breakfast Sandwich"
+    ]
+  },
+  {
+    "id": "dca-fiddler-fifer-and-practical-cafe-lunch-and-dinner",
+    "name": "Fiddler, Fifer & Practical Cafe - Starbucks (Lunch & Dinner)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/fiddler-fifer-and-practical-cafe/menus/lunch-and-dinner/",
+    "added": [],
+    "removed": [
+      "— Impossible™ Breakfast Sandwich"
+    ]
+  },
+  {
+    "id": "dca-flos-v8-cafe",
+    "name": "Flo's V8 Cafe",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/flos-v8-cafe/menus/lunch-and-dinner/",
+    "added": [],
+    "removed": [
+      "Thanksgiving Dinner [Available Thanksgiving Day]",
+      "Kids' Thanksgiving Dinner [Available Thanksgiving Day]"
+    ]
+  },
+  {
+    "id": "dca-lamplight-lounge-brunch",
+    "name": "Lamplight Lounge (Brunch)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge/menus/brunch/",
+    "added": [
+      "— Brown Soul Quiero Maiz, South Gate, CA"
+    ],
+    "removed": [
+      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
+    ]
+  },
+  {
+    "id": "dca-lamplight-lounge-lunch",
+    "name": "Lamplight Lounge (Lunch)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge/menus/lunch/",
+    "added": [
+      "— Brown Soul Quiero Maiz, South Gate, CA"
+    ],
+    "removed": [
+      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
+    ]
+  },
+  {
+    "id": "dca-lamplight-lounge-dinner",
+    "name": "Lamplight Lounge (Dinner)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge/menus/dinner/",
+    "added": [
+      "— Brown Soul Quiero Maiz, South Gate, CA"
+    ],
+    "removed": [
+      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
+    ]
+  },
+  {
+    "id": "dca-lamplight-lounge-boardwalk-dining-lunch",
+    "name": "Lamplight Lounge Boardwalk Dining (Lunch)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge-boardwalk-dining/menus/lunch/",
+    "added": [
+      "— Brown Soul Quiero Maiz, South Gate, CA"
+    ],
+    "removed": [
+      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
+    ]
+  },
+  {
+    "id": "dca-lamplight-lounge-boardwalk-dining-dinner",
+    "name": "Lamplight Lounge Boardwalk Dining (Dinner)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge-boardwalk-dining/menus/dinner/",
+    "added": [
+      "— Brown Soul Quiero Maiz, South Gate, CA"
+    ],
+    "removed": [
+      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
+    ]
+  },
+  {
+    "id": "dca-paradise-garden-grill",
+    "name": "Paradise Garden Grill",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/paradise-garden-grill/menus/lunch-and-dinner/",
+    "added": [
+      "— Red Velvet Cake Flan"
+    ],
+    "removed": [
+      "Red Velvet Cake Flan [Available starting November 13]"
     ]
   }
 ]
