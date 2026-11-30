@@ -1,183 +1,137 @@
 [
   {
-    "id": "dca-carthay-circle-lounge-dinner",
-    "name": "Carthay Circle Lounge (Dinner)",
+    "id": "dca-smokejumpers-grill-lunch-and-dinner",
+    "name": "Smokejumpers Grill (Lunch & Dinner)",
     "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-lounge/menus/dinner/",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/smokejumpers-grill/menus/lunch-and-dinner/",
     "added": [
-      "— Harissa Jidori Chicken",
-      "— Farmers Market Greens"
+      "— Loaded Pulled Pork Fries",
+      "— Strawberry Summer Salad",
+      "— Fried Pickles",
+      "— Chipotle BBQ Bacon Double Cheeseburger",
+      "— Double Cheeseburger",
+      "— Spicy Chicken Sandwich",
+      "— Grilled Chicken Sandwich",
+      "— Chicken Tenders",
+      "— Double Impossible™ Cheeseburger",
+      "— Fries",
+      "— Onion Rings",
+      "— Double Basecamp Burger",
+      "— Chocolate Shake",
+      "— Vanilla Shake"
     ],
     "removed": [
-      "— *Oven Roasted Jidori Chicken Breast"
+      "— French Toast Sticks",
+      "— Breakfast Sandwich",
+      "— Classic Breakfast Burrito",
+      "— Chorizo Burrito",
+      "— Breakfast Seasoned Fries",
+      "— Bacon",
+      "— Sausage Patty",
+      "— Fried Egg",
+      "— Hash Browns",
+      "— Molcajete Salsa",
+      "— Kids' Breakfast Sandwich",
+      "— Simply Orange®",
+      "— Fish/Shellfish Chorizo Breakfast Burrito"
     ]
   },
   {
-    "id": "dca-carthay-circle-restaurant",
-    "name": "Carthay Circle Restaurant",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-restaurant/menus/dinner/",
+    "id": "dl-cafe-orleans-lunch",
+    "name": "Cafe Orleans (Lunch)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/cafe-orleans/menus/lunch/",
     "added": [
-      "— *Citrus Cured Smoked Salmon",
-      "— Roasted Beets",
-      "— *Crispy Black Sesame Shrimp",
-      "— Poached Pear and Endive Salad",
-      "*Snake River Farms American Wagyu Picanha Steak",
-      "— Half Jidori Chicken",
-      "— *Day Boat Sustainable Fish",
-      "— Braised Australian Lamb Shank",
-      "— *Signature Thick Cut Pork Chop",
-      "— Porcini Mushroom Raviolis",
-      "White Cheddar Parker House Pull Apart Bread",
-      "— Brussels Sprouts"
+      "— Pumpkin Pie"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-cafe-orleans-dinner",
+    "name": "Cafe Orleans (Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/cafe-orleans/menus/dinner/",
+    "added": [
+      "— Pumpkin Pie"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-carnation-cafe-breakfast",
+    "name": "Carnation Cafe (Breakfast)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/carnation-cafe/menus/breakfast/",
+    "added": [
+      "— Oatmeal",
+      "— Pomegranate-Jalapeño-Ginger Spritzer"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-carnation-cafe-lunch",
+    "name": "Carnation Cafe (Lunch)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/carnation-cafe/menus/lunch/",
+    "added": [
+      "— Holiday Dinner Special",
+      "— Kids Holiday Dinner Special",
+      "— Pomegranate-Jalapeño-Ginger Spritzer"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-carnation-cafe-dinner",
+    "name": "Carnation Cafe (Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/carnation-cafe/menus/dinner/",
+    "added": [
+      "— Holiday Dinner Special",
+      "— Kids Holiday Dinner Special",
+      "— Pomegranate-Jalapeño-Ginger Spritzer"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-docking-bay-7-food-and-cargo",
+    "name": "Docking Bay 7 Food and Cargo",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/docking-bay-7-food-and-cargo/menus/",
+    "added": [
+      "— Kashyyyk Cake",
+      "Youngling Cheesy Noodles with Fried Chicken Tip Yip, served with choice of small DASANI® Water or small Lowfat Milk"
     ],
     "removed": [
-      "— Blue Fin Tuna Crudo*",
-      "— Summer Watermelon Habanero Aguachile",
-      "— Tempura Fried Shrimps",
-      "— Seasonal Stone Fruit & Tomato Salad",
-      "— Grilled American Wagyu Picanha",
-      "— “Tamarind-Adobo” Half Chicken",
-      "— Sustainable Fish of the Day*",
-      "— Lamb Shawarma Cutlets",
-      "— Signature Thick Cut Pork Chop*",
-      "Tagliolini Pasta Tossed with a Poblano Pesto",
-      "White Cheddar Parker House Rolls",
-      "— Roasted Broccolini",
-      "— Crunchy Chicken Tacos"
+      "Kashyyyk Cake [Available starting November 17]"
     ]
   },
   {
-    "id": "dca-clarabelles-hand-scooped-ice-cream-breakfast",
-    "name": "Clarabelle's Hand-Scooped Ice Cream (Breakfast)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/clarabelles-hand-scooped-ice-cream/menus/breakfast/",
-    "added": [],
-    "removed": [
-      "— Frozen Banoffee Banana"
-    ]
-  },
-  {
-    "id": "dca-clarabelles-hand-scooped-ice-cream-snack",
-    "name": "Clarabelle's Hand-Scooped Ice Cream (Snack)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/clarabelles-hand-scooped-ice-cream/menus/snack/",
-    "added": [],
-    "removed": [
-      "— Frozen Banoffee Banana"
-    ]
-  },
-  {
-    "id": "dca-cozy-cone-motel",
-    "name": "Cozy Cone Motel",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/cozy-cone-motel/menus/snack/",
-    "added": [],
-    "removed": [
-      "— Tarantula Hill Liquid Hazy Candy IPA"
-    ]
-  },
-  {
-    "id": "dca-fiddler-fifer-and-practical-cafe-breakfast",
-    "name": "Fiddler, Fifer & Practical Cafe - Starbucks (Breakfast)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/fiddler-fifer-and-practical-cafe/menus/breakfast/",
-    "added": [],
-    "removed": [
-      "— Impossible™ Breakfast Sandwich"
-    ]
-  },
-  {
-    "id": "dca-fiddler-fifer-and-practical-cafe-lunch-and-dinner",
-    "name": "Fiddler, Fifer & Practical Cafe - Starbucks (Lunch & Dinner)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/fiddler-fifer-and-practical-cafe/menus/lunch-and-dinner/",
-    "added": [],
-    "removed": [
-      "— Impossible™ Breakfast Sandwich"
-    ]
-  },
-  {
-    "id": "dca-flos-v8-cafe",
-    "name": "Flo's V8 Cafe",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/flos-v8-cafe/menus/lunch-and-dinner/",
-    "added": [],
-    "removed": [
-      "Thanksgiving Dinner [Available Thanksgiving Day]",
-      "Kids' Thanksgiving Dinner [Available Thanksgiving Day]"
-    ]
-  },
-  {
-    "id": "dca-lamplight-lounge-brunch",
-    "name": "Lamplight Lounge (Brunch)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge/menus/brunch/",
+    "id": "dl-galactic-grill-lunch-and-dinner",
+    "name": "Galactic Grill (Lunch & Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/galactic-grill/menus/lunch-and-dinner/",
     "added": [
-      "— Brown Soul Quiero Maiz, South Gate, CA"
+      "— Merry Cranberry Crispy Chicken Sandwich",
+      "— Steakhouse Burger",
+      "— The Tenderverse",
+      "— Cheeseburger Constellation",
+      "— Galaxy Fish & Chips",
+      "— Grilled Chicken Salad",
+      "— Chopped Salad",
+      "— Galactic Cargo Fries",
+      "— Dill Pickle",
+      "— Kids' Hamburger",
+      "— Macaroni and Cheese"
     ],
     "removed": [
-      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
-    ]
-  },
-  {
-    "id": "dca-lamplight-lounge-lunch",
-    "name": "Lamplight Lounge (Lunch)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge/menus/lunch/",
-    "added": [
-      "— Brown Soul Quiero Maiz, South Gate, CA"
-    ],
-    "removed": [
-      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
-    ]
-  },
-  {
-    "id": "dca-lamplight-lounge-dinner",
-    "name": "Lamplight Lounge (Dinner)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge/menus/dinner/",
-    "added": [
-      "— Brown Soul Quiero Maiz, South Gate, CA"
-    ],
-    "removed": [
-      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
-    ]
-  },
-  {
-    "id": "dca-lamplight-lounge-boardwalk-dining-lunch",
-    "name": "Lamplight Lounge Boardwalk Dining (Lunch)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge-boardwalk-dining/menus/lunch/",
-    "added": [
-      "— Brown Soul Quiero Maiz, South Gate, CA"
-    ],
-    "removed": [
-      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
-    ]
-  },
-  {
-    "id": "dca-lamplight-lounge-boardwalk-dining-dinner",
-    "name": "Lamplight Lounge Boardwalk Dining (Dinner)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/lamplight-lounge-boardwalk-dining/menus/dinner/",
-    "added": [
-      "— Brown Soul Quiero Maiz, South Gate, CA"
-    ],
-    "removed": [
-      "— Brown Soul Quiero Maiz, Soiuth Gate, CA"
-    ]
-  },
-  {
-    "id": "dca-paradise-garden-grill",
-    "name": "Paradise Garden Grill",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/paradise-garden-grill/menus/lunch-and-dinner/",
-    "added": [
-      "— Red Velvet Cake Flan"
-    ],
-    "removed": [
-      "Red Velvet Cake Flan [Available starting November 13]"
+      "— Chicken Tenders & Waffles",
+      "— American Breakfast Burrito",
+      "— Seasonal Fruit",
+      "— Soy Chorizo Country Breakfast Burrito",
+      "— Bacon",
+      "— Sausage",
+      "— Hash Brown",
+      "— Seasoned Breakfast Potatoes",
+      "— Mini Meteor Pancake Kids Meal"
     ]
   }
 ]
