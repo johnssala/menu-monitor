@@ -1,137 +1,112 @@
 [
   {
-    "id": "dca-smokejumpers-grill-lunch-and-dinner",
-    "name": "Smokejumpers Grill (Lunch & Dinner)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/smokejumpers-grill/menus/lunch-and-dinner/",
-    "added": [
-      "— Loaded Pulled Pork Fries",
-      "— Strawberry Summer Salad",
-      "— Fried Pickles",
-      "— Chipotle BBQ Bacon Double Cheeseburger",
-      "— Double Cheeseburger",
-      "— Spicy Chicken Sandwich",
-      "— Grilled Chicken Sandwich",
-      "— Chicken Tenders",
-      "— Double Impossible™ Cheeseburger",
-      "— Fries",
-      "— Onion Rings",
-      "— Double Basecamp Burger",
-      "— Chocolate Shake",
-      "— Vanilla Shake"
-    ],
+    "id": "dl-tianas-palace",
+    "name": "Tiana's Palace",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/tianas-palace/menus/lunch-and-dinner/",
+    "added": [],
     "removed": [
-      "— French Toast Sticks",
-      "— Breakfast Sandwich",
-      "— Classic Breakfast Burrito",
-      "— Chorizo Burrito",
-      "— Breakfast Seasoned Fries",
-      "— Bacon",
-      "— Sausage Patty",
-      "— Fried Egg",
-      "— Hash Browns",
-      "— Molcajete Salsa",
-      "— Kids' Breakfast Sandwich",
-      "— Simply Orange®",
-      "— Fish/Shellfish Chorizo Breakfast Burrito"
+      "Tiana's Palace Thanksgiving Dinner [Available November 26]",
+      "Kids Homestyle Thanksgiving Dinner [Available November 26]",
+      "Sweet Potato-filled Beignet [Available November 26]"
     ]
   },
   {
-    "id": "dl-cafe-orleans-lunch",
-    "name": "Cafe Orleans (Lunch)",
-    "park": "Disneyland Park",
-    "url": "https://disneyland.disney.go.com/dining/disneyland/cafe-orleans/menus/lunch/",
-    "added": [
-      "— Pumpkin Pie"
-    ],
-    "removed": []
+    "id": "epcot-akershus-royal-banquet-hall-breakfast",
+    "name": "Akershus Royal Banquet Hall (Breakfast)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/akershus-royal-banquet-hall/menus/breakfast/",
+    "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "dl-cafe-orleans-dinner",
-    "name": "Cafe Orleans (Dinner)",
-    "park": "Disneyland Park",
-    "url": "https://disneyland.disney.go.com/dining/disneyland/cafe-orleans/menus/dinner/",
-    "added": [
-      "— Pumpkin Pie"
-    ],
-    "removed": []
+    "id": "epcot-biergarten-restaurant-lunch",
+    "name": "Biergarten Restaurant (Lunch)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/biergarten-restaurant/menus/lunch/",
+    "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "dl-carnation-cafe-breakfast",
-    "name": "Carnation Cafe (Breakfast)",
-    "park": "Disneyland Park",
-    "url": "https://disneyland.disney.go.com/dining/disneyland/carnation-cafe/menus/breakfast/",
-    "added": [
-      "— Oatmeal",
-      "— Pomegranate-Jalapeño-Ginger Spritzer"
-    ],
-    "removed": []
+    "id": "epcot-block-and-hans",
+    "name": "Block & Hans",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/block-hans/menus/bar-%E2%80%93-lounge/",
+    "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "dl-carnation-cafe-lunch",
-    "name": "Carnation Cafe (Lunch)",
-    "park": "Disneyland Park",
-    "url": "https://disneyland.disney.go.com/dining/disneyland/carnation-cafe/menus/lunch/",
-    "added": [
-      "— Holiday Dinner Special",
-      "— Kids Holiday Dinner Special",
-      "— Pomegranate-Jalapeño-Ginger Spritzer"
-    ],
-    "removed": []
+    "id": "epcot-canada-popcorn-cart",
+    "name": "Canada Popcorn Cart",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/popcorn-at-canada-pavilion/menus/snack/",
+    "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "dl-carnation-cafe-dinner",
-    "name": "Carnation Cafe (Dinner)",
-    "park": "Disneyland Park",
-    "url": "https://disneyland.disney.go.com/dining/disneyland/carnation-cafe/menus/dinner/",
-    "added": [
-      "— Holiday Dinner Special",
-      "— Kids Holiday Dinner Special",
-      "— Pomegranate-Jalapeño-Ginger Spritzer"
-    ],
-    "removed": []
+    "id": "epcot-chefs-de-france-lunch",
+    "name": "Chefs de France (Lunch)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/chefs-de-france/menus/lunch/",
+    "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "dl-docking-bay-7-food-and-cargo",
-    "name": "Docking Bay 7 Food and Cargo",
-    "park": "Disneyland Park",
-    "url": "https://disneyland.disney.go.com/dining/disneyland/docking-bay-7-food-and-cargo/menus/",
-    "added": [
-      "— Kashyyyk Cake",
-      "Youngling Cheesy Noodles with Fried Chicken Tip Yip, served with choice of small DASANI® Water or small Lowfat Milk"
-    ],
-    "removed": [
-      "Kashyyyk Cake [Available starting November 17]"
-    ]
+    "id": "epcot-chefs-de-france-dinner",
+    "name": "Chefs de France (Dinner)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/chefs-de-france/menus/dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "dl-galactic-grill-lunch-and-dinner",
-    "name": "Galactic Grill (Lunch & Dinner)",
-    "park": "Disneyland Park",
-    "url": "https://disneyland.disney.go.com/dining/disneyland/galactic-grill/menus/lunch-and-dinner/",
-    "added": [
-      "— Merry Cranberry Crispy Chicken Sandwich",
-      "— Steakhouse Burger",
-      "— The Tenderverse",
-      "— Cheeseburger Constellation",
-      "— Galaxy Fish & Chips",
-      "— Grilled Chicken Salad",
-      "— Chopped Salad",
-      "— Galactic Cargo Fries",
-      "— Dill Pickle",
-      "— Kids' Hamburger",
-      "— Macaroni and Cheese"
-    ],
-    "removed": [
-      "— Chicken Tenders & Waffles",
-      "— American Breakfast Burrito",
-      "— Seasonal Fruit",
-      "— Soy Chorizo Country Breakfast Burrito",
-      "— Bacon",
-      "— Sausage",
-      "— Hash Brown",
-      "— Seasoned Breakfast Potatoes",
-      "— Mini Meteor Pancake Kids Meal"
-    ]
+    "id": "epcot-choza-de-margarita",
+    "name": "Choza de Margarita",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/choza-de-margarita/menus/snack/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-connections-cafe",
+    "name": "Connections Café (Starbucks)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/connections-cafe/menus/coffee-%E2%80%93-bakery/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-connections-eatery",
+    "name": "Connections Eatery",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/connections-eatery/menus/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-coral-reef-restaurant",
+    "name": "Coral Reef Restaurant",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/coral-reef-restaurant/menus/dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-crepes-a-emporter",
+    "name": "Crêpes À Emporter by La Crêperie de Paris",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/crepes-a-emporter/menus/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-fife-and-drum-tavern",
+    "name": "Fife & Drum Tavern",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/fife-and-drum-tavern/menus/snack/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-funnel-cake",
+    "name": "Funnel Cake – EPCOT",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/funnel-cake/menus/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-gelateria-toscana",
+    "name": "Gelateria Toscana",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/gelateria-toscana/menus/snack/",
+    "error": "Navigation timeout of 90000 ms exceeded"
   }
 ]
