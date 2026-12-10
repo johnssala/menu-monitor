@@ -1,145 +1,30 @@
 [
   {
-    "id": "mk-astrofizz",
-    "name": "Astrofizz",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/astrofizz/menus/",
+    "id": "tl-lowtide-lous",
+    "name": "Lowtide Lou's",
+    "park": "Typhoon Lagoon",
+    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/low-tide-lou/menus/snack/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "mk-auntie-gravitys-galactic-goodies",
-    "name": "Auntie Gravity's Galactic Goodies",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/auntie-gravitys-galactic-goodies/menus/",
+    "id": "tl-snack-shack",
+    "name": "Snack Shack",
+    "park": "Typhoon Lagoon",
+    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/snack-shack/menus/snack/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "mk-be-our-guest-restaurant-special",
-    "name": "Be Our Guest Restaurant (Special)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/be-our-guest-restaurant/menus/special/",
+    "id": "tl-surf-doggies",
+    "name": "Surf Doggies",
+    "park": "Typhoon Lagoon",
+    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/surf-doggies/menus/snack/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "mk-be-our-guest-restaurant-lunch",
-    "name": "Be Our Guest Restaurant (Lunch)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/be-our-guest-restaurant/menus/lunch/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-be-our-guest-restaurant-dinner",
-    "name": "Be Our Guest Restaurant (Dinner)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/be-our-guest-restaurant/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-caseys-corner",
-    "name": "Casey's Corner",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/caseys-corner/menus/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-chesire-cafe",
-    "name": "Cheshire Café",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/cheshire-cafe/menus/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-cinderellas-royal-table-dinner",
-    "name": "Cinderella's Royal Table (Dinner)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/cinderella-royal-table/menus/dinner/",
-    "added": [
-      "— Roasted Pork Belly (Party Exclusive)"
-    ],
-    "removed": []
-  },
-  {
-    "id": "mk-columbia-harbour-house",
-    "name": "Columbia Harbour House",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/columbia-harbour-house/menus/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-cosmic-rays-starlight-cafe",
-    "name": "Cosmic Ray's Starlight Café",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/cosmic-ray-starlight-cafe/menus/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-gastons-tavern",
-    "name": "Gaston's Tavern",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/gastons-tavern/menus/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-golden-oak-outpost-breakfast",
-    "name": "Golden Oak Outpost (Breakfast)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/golden-oak-outpost/menus/breakfast/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-golden-oak-outpost-lunch-and-dinner",
-    "name": "Golden Oak Outpost (Lunch & Dinner)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/golden-oak-outpost/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-jungle-navigation-skipper-canteen-lunch",
-    "name": "Jungle Navigation Co. LTD Skipper Canteen (Lunch)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/menus/lunch/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-jungle-navigation-skipper-canteen-dinner",
-    "name": "Jungle Navigation Co. LTD Skipper Canteen (Dinner)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/jungle-navigation-skipper-canteen/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-liberty-square-market",
-    "name": "Liberty Square Market",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/liberty-square-market/menus/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-liberty-tree-tavern-lunch",
-    "name": "Liberty Tree Tavern (Lunch)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/liberty-tree-tavern/menus/lunch/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-liberty-tree-tavern-dinner",
-    "name": "Liberty Tree Tavern (Dinner)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/liberty-tree-tavern/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-main-street-bakery",
-    "name": "Main Street Bakery (Starbucks)",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/main-street-bakery/menus/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "mk-pecos-bill-tall-tale-inn-and-cafe",
-    "name": "Pecos Bill Tall Tale Inn and Cafe",
-    "park": "Magic Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/pecos-bill-tall-tale-inn-and-cafe/menus/",
+    "id": "tl-typhoon-tillys",
+    "name": "Typhoon Tilly's",
+    "park": "Typhoon Lagoon",
+    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/typhoon-tilly/menus/lunch-and-dinner/",
     "error": "Navigation timeout of 90000 ms exceeded"
   }
 ]
