@@ -1,30 +1,38 @@
 [
   {
-    "id": "tl-lowtide-lous",
-    "name": "Lowtide Lou's",
-    "park": "Typhoon Lagoon",
-    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/low-tide-lou/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
+    "id": "ush-city-snack-shop",
+    "name": "City Snack Shop",
+    "park": "Universal Studios Hollywood",
+    "url": "https://www.universalstudioshollywood.com/web/en/us/things-to-do/dining/city-snack-shop/menu.html",
+    "added": [
+      "Festive cinnamon roll decorated with color sugars and sprinkles. Served with cream cheese icing.",
+      "Spicy Mac & Cheese with herb chicken and green onions served in a crunchy cone.",
+      "Creamy Mac & Cheese with smoked beef brisket and parsley served in a crunchy cone.",
+      "Classic Mac & Cheese",
+      "Creamy Mac & Cheese with fish shaped crackers served in a crunchy cone."
+    ],
+    "removed": [
+      "Fritos Scoops topped with whiskey BBQ sauce pork burnt ends and cheddar cheese.",
+      "Giant Cinnamon Roll",
+      "Giant cinnamon roll topped with powdered sugar served with cream cheese frosting."
+    ]
   },
   {
-    "id": "tl-snack-shack",
-    "name": "Snack Shack",
-    "park": "Typhoon Lagoon",
-    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/snack-shack/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "tl-surf-doggies",
-    "name": "Surf Doggies",
-    "park": "Typhoon Lagoon",
-    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/surf-doggies/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "tl-typhoon-tillys",
-    "name": "Typhoon Tilly's",
-    "park": "Typhoon Lagoon",
-    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/typhoon-tilly/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
+    "id": "ush-minion-cafe",
+    "name": "Minion Cafe",
+    "park": "Universal Studios Hollywood",
+    "url": "https://www.universalstudioshollywood.com/web/en/us/things-to-do/dining/minion-cafe/menu.html",
+    "added": [
+      "Brisket, chimichurri, white American cheese, roasted garlic aioli.",
+      "BBQ seasoned half chicken with minion tots and gravy.",
+      "Creamy white queso mac and cheese topped with chicken, tortilla strips, and parsley."
+    ],
+    "removed": [
+      "Brisket, chimichurri, provolone cheese, roasted garlic aioli.",
+      "Herb half chicken, Minion tots and gravy.",
+      "Creamy white queso mac and cheese topped with tortilla strips.",
+      "cold brew, banana syrup, vanilla syrup and banana sweet cream cold foam with a mistletoe candy and holiday sprinkes",
+      "lemonade, pinapple juice and banana syrup with a cherry pop rocks marshmallow rim and a marshmallow treat present"
+    ]
   }
 ]
