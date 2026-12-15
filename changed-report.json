@@ -1,193 +1,97 @@
 [
   {
-    "id": "ak-tiffins-restaurant-lunch",
-    "name": "Tiffins Restaurant (Lunch)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tiffins/menus/lunch/",
-    "added": [],
-    "removed": [
-      "— Korean Barbecue Pork Belly Bao Buns",
-      "— Grilled Beef Tenderloin"
-    ]
-  },
-  {
-    "id": "ak-tiffins-restaurant-dinner",
-    "name": "Tiffins Restaurant (Dinner)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tiffins/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-trek-snacks",
-    "name": "Trek Snacks",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/trek-snacks/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-warung-outpost",
-    "name": "Warung Outpost",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/warung-outpost/menus/bar-%E2%80%93-lounge/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-yak-and-yeti-local-food-cafes-breakfast",
-    "name": "Yak & Yeti Local Food Cafes (Breakfast)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-local-foods-cafe/menus/breakfast/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "ak-yak-and-yeti-local-food-cafes-lunch-and-dinner",
-    "name": "Yak & Yeti Local Food Cafes (Lunch & Dinner)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-local-foods-cafe/menus/lunch-and-dinner/",
-    "added": [
-      "— Breakfast Bowl",
-      "— Breakfast Bowl with Bacon or Sausage",
-      "— Egg White English Muffin",
-      "— Sausage and Egg English Muffin",
-      "— Fruit Salad",
-      "— Yogurt Parfait",
-      "— Hash Brown Bites",
-      "— Pancake Sausage Stick",
-      "— French Toast",
-      "— Simply® Orange",
-      "— Freshly Brewed Coffee"
-    ],
-    "removed": [
-      "— Honey Sesame Chicken",
-      "— Yeti Cheeseburger",
-      "— Firecracker Shrimp",
-      "— Korean Fried Chicken Sandwich",
-      "— Korean Barbecue Rib Tips",
-      "— Teriyaki Chicken Salad",
-      "— Vegetable Tikka Masala",
-      "— Pork Egg Rolls - 2 Rolls",
-      "— Chicken Fried Rice",
-      "— Crispy Pork Pot Stickers",
-      "— Pork Egg Rolls - 1 Roll",
-      "— Snack Chicken Fried Rice",
-      "— Basket of French Fries",
-      "— Banana Pudding Parfait",
-      "— Mini Mango Pie",
-      "— Cheeseburger",
-      "— Chicken Strips",
-      "— PB&J Uncrustable",
-      "— Assorted Fountain Beverages",
-      "— Souvenir Panda Cup",
-      "— DASANI® Bottled Water",
-      "— Milk",
-      "— Chocolate Milk",
-      "— Bud Light Lager",
-      "— Safari Amber Lager",
-      "— Local Seasonal Beer",
-      "— Opici Family Sangria",
-      "J Pop Tokyo Sparkling Cocktail"
-    ]
-  },
-  {
-    "id": "ak-yak-and-yeti-restaurant-dinner",
-    "name": "Yak & Yeti Restaurant (Dinner)",
-    "park": "Animal Kingdom",
-    "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/yak-and-yeti-restaurant/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-arctic-expeditions",
-    "name": "Arctic Expeditions",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/arctic-expeditions/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-avalunch",
-    "name": "Avalunch",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/avalunch/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-cooling-hut-all-day",
-    "name": "Cooling Hut (All-Day)",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/cooling-hut/menus/all-day/",
-    "added": [],
-    "removed": [
-      "— Mickey -shaped Pretzel",
-      "— Assorted Chips",
-      "— Fresh Fruit Cup",
-      "— Cheese Snack Cup",
-      "— Popcorn - Souvenir Bucket",
-      "— Mickey's Premium Ice Cream Bar",
-      "— Mickey's Premium Ice Cream Sandwich",
-      "— Outshine® Strawberry Fruit Bar",
-      "— Assorted Fountain Beverages",
-      "— Simply® Orange",
-      "— DASANI® Bottled Water",
-      "— smartwater®",
-      "— Freshly Brewed Joffrey's Coffee™"
-    ]
-  },
-  {
-    "id": "bb-cooling-hut-snack",
-    "name": "Cooling Hut (Snack)",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/cooling-hut/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-i-c-expeditions",
-    "name": "I.C. Expeditions",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/i-c-expeditions/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-lottawatta-lodge-all-day",
-    "name": "Lottawatta Lodge (All-Day)",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/lottawatta-lodge/menus/all-day/",
-    "added": [
-      "— Mickey Toy Soldier Drummer Sipper"
-    ],
-    "removed": []
-  },
-  {
-    "id": "bb-lottawatta-lodge-lunch-and-dinner",
-    "name": "Lottawatta Lodge (Lunch & Dinner)",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/lottawatta-lodge/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "bb-warming-hut",
-    "name": "Warming Hut",
-    "park": "Blizzard Beach",
-    "url": "https://disneyworld.disney.go.com/dining/blizzard-beach/warming-hut/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "dca-award-wieners",
-    "name": "Award Wieners",
+    "id": "dca-carthay-circle-lounge-dinner",
+    "name": "Carthay Circle Lounge (Dinner)",
     "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/award-wieners/menus/lunch-and-dinner/",
-    "added": [],
-    "removed": [
-      "— Coco Lantern Sipper"
-    ]
-  },
-  {
-    "id": "dca-carthay-circle-lounge-lunch",
-    "name": "Carthay Circle Lounge (Lunch)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-lounge/menus/lunch/",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-lounge/menus/dinner/",
     "added": [
       "— Seasonal Dessert"
     ],
     "removed": [
       "— Strawberry-Matcha Popsicle"
     ]
+  },
+  {
+    "id": "dca-carthay-circle-restaurant",
+    "name": "Carthay Circle Restaurant",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-restaurant/menus/dinner/",
+    "added": [
+      "— Cranberry-Orange Butter Cake",
+      "— Gingerbread Espresso Tart"
+    ],
+    "removed": [
+      "— Warm Brown Butter Hummingbird Cake",
+      "— Chocolate Pumpkin Feather Cake"
+    ]
+  },
+  {
+    "id": "dca-clarabelles-hand-scooped-ice-cream-breakfast",
+    "name": "Clarabelle's Hand-Scooped Ice Cream (Breakfast)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/clarabelles-hand-scooped-ice-cream/menus/breakfast/",
+    "added": [],
+    "removed": [
+      "— Coco Lantern Sipper"
+    ]
+  },
+  {
+    "id": "dca-clarabelles-hand-scooped-ice-cream-snack",
+    "name": "Clarabelle's Hand-Scooped Ice Cream (Snack)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/clarabelles-hand-scooped-ice-cream/menus/snack/",
+    "added": [],
+    "removed": [
+      "— Coco Lantern Sipper"
+    ]
+  },
+  {
+    "id": "dca-fiddler-fifer-and-practical-cafe-breakfast",
+    "name": "Fiddler, Fifer & Practical Cafe - Starbucks (Breakfast)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/fiddler-fifer-and-practical-cafe/menus/breakfast/",
+    "added": [
+      "— Iced Snowcap Marshmallow Hot Chocolate",
+      "— Snowcap Marshmallow Mocha - Grande"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dca-fiddler-fifer-and-practical-cafe-lunch-and-dinner",
+    "name": "Fiddler, Fifer & Practical Cafe - Starbucks (Lunch & Dinner)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/fiddler-fifer-and-practical-cafe/menus/lunch-and-dinner/",
+    "added": [
+      "— Iced Snowcap Marshmallow Hot Chocolate",
+      "— Snowcap Marshmallow Mocha - Grande"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dca-ghirardelli-soda-fountain-and-chocolate-shop",
+    "name": "Ghirardelli Soda Fountain and Chocolate Shop",
+    "park": "Disney California Adventure",
+    "url": "https://disneyworld.disney.go.com/dining/disney-springs/ghirardelli-soda-fountain/menus/snack/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "dca-pym-test-kitchen-breakfast",
+    "name": "Pym Test Kitchen (Breakfast)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/pym-test-kitchen/menus/breakfast/",
+    "added": [
+      "— Latverian Libation"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dca-pym-test-kitchen-lunch-and-dinner",
+    "name": "Pym Test Kitchen (Lunch & Dinner)",
+    "park": "Disney California Adventure",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/pym-test-kitchen/menus/lunch-and-dinner/",
+    "added": [
+      "— Latverian Libation"
+    ],
+    "removed": []
   }
 ]
