@@ -1,97 +1,82 @@
 [
   {
-    "id": "dca-carthay-circle-lounge-dinner",
-    "name": "Carthay Circle Lounge (Dinner)",
+    "id": "dca-shawarma-palace-snack",
+    "name": "Shawarma Palace (Snack)",
     "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-lounge/menus/dinner/",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/shawarma-palace/menus/snack/",
     "added": [
-      "— Seasonal Dessert"
+      "— Doom Dog"
     ],
-    "removed": [
-      "— Strawberry-Matcha Popsicle"
-    ]
+    "removed": []
   },
   {
-    "id": "dca-carthay-circle-restaurant",
-    "name": "Carthay Circle Restaurant",
+    "id": "dca-smokejumpers-grill-breakfast",
+    "name": "Smokejumpers Grill (Breakfast)",
     "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/carthay-circle-restaurant/menus/dinner/",
-    "added": [
-      "— Cranberry-Orange Butter Cake",
-      "— Gingerbread Espresso Tart"
-    ],
-    "removed": [
-      "— Warm Brown Butter Hummingbird Cake",
-      "— Chocolate Pumpkin Feather Cake"
-    ]
-  },
-  {
-    "id": "dca-clarabelles-hand-scooped-ice-cream-breakfast",
-    "name": "Clarabelle's Hand-Scooped Ice Cream (Breakfast)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/clarabelles-hand-scooped-ice-cream/menus/breakfast/",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/smokejumpers-grill/menus/breakfast/",
     "added": [],
     "removed": [
       "— Coco Lantern Sipper"
     ]
   },
   {
-    "id": "dca-clarabelles-hand-scooped-ice-cream-snack",
-    "name": "Clarabelle's Hand-Scooped Ice Cream (Snack)",
+    "id": "dca-smokejumpers-grill-lunch-and-dinner",
+    "name": "Smokejumpers Grill (Lunch & Dinner)",
     "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/clarabelles-hand-scooped-ice-cream/menus/snack/",
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/smokejumpers-grill/menus/lunch-and-dinner/",
     "added": [],
     "removed": [
       "— Coco Lantern Sipper"
     ]
   },
   {
-    "id": "dca-fiddler-fifer-and-practical-cafe-breakfast",
-    "name": "Fiddler, Fifer & Practical Cafe - Starbucks (Breakfast)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/fiddler-fifer-and-practical-cafe/menus/breakfast/",
-    "added": [
-      "— Iced Snowcap Marshmallow Hot Chocolate",
-      "— Snowcap Marshmallow Mocha - Grande"
-    ],
-    "removed": []
+    "id": "dl-alien-pizza-planet",
+    "name": "Alien Pizza Planet",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/alien-pizza-planet/menus/lunch-and-dinner/",
+    "added": [],
+    "removed": [
+      "— Coco Lantern Sipper"
+    ]
   },
   {
-    "id": "dca-fiddler-fifer-and-practical-cafe-lunch-and-dinner",
-    "name": "Fiddler, Fifer & Practical Cafe - Starbucks (Lunch & Dinner)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/fiddler-fifer-and-practical-cafe/menus/lunch-and-dinner/",
-    "added": [
-      "— Iced Snowcap Marshmallow Hot Chocolate",
-      "— Snowcap Marshmallow Mocha - Grande"
-    ],
-    "removed": []
+    "id": "dl-cafe-orleans-lunch",
+    "name": "Cafe Orleans (Lunch)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/cafe-orleans/menus/lunch/",
+    "added": [],
+    "removed": [
+      "— Pumpkin Pie"
+    ]
   },
   {
-    "id": "dca-ghirardelli-soda-fountain-and-chocolate-shop",
-    "name": "Ghirardelli Soda Fountain and Chocolate Shop",
-    "park": "Disney California Adventure",
-    "url": "https://disneyworld.disney.go.com/dining/disney-springs/ghirardelli-soda-fountain/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
+    "id": "dl-cafe-orleans-dinner",
+    "name": "Cafe Orleans (Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/cafe-orleans/menus/dinner/",
+    "added": [],
+    "removed": [
+      "— Pumpkin Pie"
+    ]
   },
   {
-    "id": "dca-pym-test-kitchen-breakfast",
-    "name": "Pym Test Kitchen (Breakfast)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/pym-test-kitchen/menus/breakfast/",
-    "added": [
-      "— Latverian Libation"
-    ],
-    "removed": []
+    "id": "dl-galactic-grill-breakfast",
+    "name": "Galactic Grill (Breakfast)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/galactic-grill/menus/breakfast/",
+    "added": [],
+    "removed": [
+      "— Coco Lantern Sipper"
+    ]
   },
   {
-    "id": "dca-pym-test-kitchen-lunch-and-dinner",
-    "name": "Pym Test Kitchen (Lunch & Dinner)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/pym-test-kitchen/menus/lunch-and-dinner/",
-    "added": [
-      "— Latverian Libation"
-    ],
-    "removed": []
+    "id": "dl-galactic-grill-lunch-and-dinner",
+    "name": "Galactic Grill (Lunch & Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/galactic-grill/menus/lunch-and-dinner/",
+    "added": [],
+    "removed": [
+      "— Coco Lantern Sipper"
+    ]
   }
 ]
