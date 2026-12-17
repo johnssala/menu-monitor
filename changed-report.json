@@ -1,1 +1,176 @@
-[]
+[
+  {
+    "id": "dl-hungry-bear-barbecue-jamboree",
+    "name": "Hungry Bear Barbecue Jamboree",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/hungry-bear-barbecue/menus/lunch-and-dinner/",
+    "added": [
+      "— Watermelon Lemonade"
+    ],
+    "removed": [
+      "\"Bear\"giving Sandwich [Available November 26 - 29]"
+    ]
+  },
+  {
+    "id": "dl-jolly-holiday-bakery-cafe-breakfast",
+    "name": "Jolly Holiday Bakery Cafe (Breakfast)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/jolly-holiday-bakery-cafe/menus/breakfast/",
+    "added": [],
+    "removed": [
+      "Mickey Birthday Cupcake [Available starting November 18]",
+      "Minnie Birthday Cupcake [Available starting November 18]"
+    ]
+  },
+  {
+    "id": "dl-jolly-holiday-bakery-cafe-lunch-and-dinner",
+    "name": "Jolly Holiday Bakery Cafe (Lunch & Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/jolly-holiday-bakery-cafe/menus/lunch-and-dinner/",
+    "added": [],
+    "removed": [
+      "Mickey Birthday Cupcake [Available starting November 18]",
+      "Minnie Birthday Cupcake [Available starting November 18]"
+    ]
+  },
+  {
+    "id": "dl-market-house-breakfast",
+    "name": "Market House - Starbucks (Breakfast)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/market-house/menus/breakfast/",
+    "added": [
+      "— Snowcap Marshmallow Mocha - Grande",
+      "Iced Snowcap Marshmallow Hot Chocolate - Grande"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-market-house-lunch-and-dinner",
+    "name": "Market House - Starbucks (Lunch & Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/market-house/menus/lunch-and-dinner/",
+    "added": [
+      "— Snowcap Marshmallow Mocha - Grande",
+      "Iced Snowcap Marshmallow Hot Chocolate - Grande"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-maurices-treats",
+    "name": "Maurice's Treats",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/maurices-treats/menus/snack/",
+    "added": [
+      "— Sea Salt Vanilla Cream"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-milk-stand-galaxys-edge",
+    "name": "Milk Stand – Star Wars: Galaxy's Edge",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/milk-stand/menus/",
+    "added": [
+      "— Wookiee Ookiee",
+      "Blue Milk with Golden Lichen Paddy Frog Eggs"
+    ],
+    "removed": [
+      "Wookiee Ookiee [Available starting November 17]",
+      "— Polystarch Puffbread",
+      "Blue Milk with Golden Lichen Paddy Frog Eggs [Available starting November 17]"
+    ]
+  },
+  {
+    "id": "dl-ogas-cantina-breakfast",
+    "name": "Oga's Cantina (Breakfast)",
+    "park": "Disneyland Park",
+    "url": "https://disneyworld.disney.go.com/dining/hollywood-studios/ogas-cantina/menus/breakfast/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "dl-ogas-cantina-lunch",
+    "name": "Oga's Cantina (Lunch)",
+    "park": "Disneyland Park",
+    "url": "https://disneyworld.disney.go.com/dining/hollywood-studios/ogas-cantina/menus/lunch/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "dl-ogas-cantina-dinner",
+    "name": "Oga's Cantina (Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyworld.disney.go.com/dining/hollywood-studios/ogas-cantina/menus/dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "dl-rancho-del-zocalo-restaurante",
+    "name": "Rancho del Zocalo Restaurante",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/rancho-del-zocalo-restaurante/menus/lunch-and-dinner/",
+    "added": [
+      "— Holiday Stainless Steel Tumbler",
+      "— Holiday Travel Tumbler",
+      "— Stitch Christmas Tree Sipper",
+      "— Holiday Ornament Glow Cube",
+      "— Hot Chocolate Café"
+    ],
+    "removed": [
+      "— Honey Crisp Apple Crumble Cake",
+      "— Abuelita® Hot Chocolate"
+    ]
+  },
+  {
+    "id": "dl-refreshment-corner",
+    "name": "Refreshment Corner",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/refreshment-corner/menus/lunch-and-dinner/",
+    "added": [
+      "— Cinnamon Roll Pretzel"
+    ],
+    "removed": [
+      "— Coco Lantern Sipper",
+      "— Philly Cheese Potato",
+      "— All-Beef Hot Dog Basket",
+      "— Chili Cheese Dog Basket",
+      "— Mac & Cheese in a Sourdough Bread Bowl",
+      "— Mac & Cheese Dog Basket",
+      "— Hearty Chili",
+      "Mac & Cheese Chili in a Sourdough Bread Bowl",
+      "— POWER Pack",
+      "— Fish/Shellfish Kids' POWER Pack"
+    ]
+  },
+  {
+    "id": "dl-river-belle-terrace-lunch",
+    "name": "River Belle Terrace (Lunch)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/river-belle-terrace/menus/lunch/",
+    "added": [
+      "— Chocolate Torte"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-river-belle-terrace-dinner",
+    "name": "River Belle Terrace (Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/river-belle-terrace/menus/dinner/",
+    "added": [
+      "— Chocolate Torte"
+    ],
+    "removed": []
+  },
+  {
+    "id": "dl-ronto-roasters-breakfast",
+    "name": "Ronto Roasters (Breakfast)",
+    "park": "Disneyland Park",
+    "url": "https://disneyworld.disney.go.com/dining/hollywood-studios/ronto-roasters/menus/breakfast/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "dl-ronto-roasters-lunch-and-dinner",
+    "name": "Ronto Roasters (Lunch & Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyworld.disney.go.com/dining/hollywood-studios/ronto-roasters/menus/lunch-and-dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  }
+]
