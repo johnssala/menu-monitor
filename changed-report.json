@@ -1,159 +1,166 @@
 [
   {
-    "id": "epcot-geo-82-lunch",
-    "name": "GEO-82 (Lunch)",
+    "id": "epcot-sommerfest",
+    "name": "Sommerfest",
     "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/geo-82-lounge/menus/lunch/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-geo-82-dinner",
-    "name": "GEO-82 (Dinner)",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/geo-82-lounge/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-kabuki-cafe",
-    "name": "Kabuki Cafe",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/kabuki-cafe/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-katsura-grill",
-    "name": "Katsura Grill",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/katsura-grill/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-kringla-bakeri-og-kafe",
-    "name": "Kringla Bakeri Og Kafe",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/kringla-bakeri-og-kafe/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-l-artisan-des-glaces",
-    "name": "L'Artisan des Glaces",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/l-artisan-des-glaces/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-la-cantina-de-san-angel",
-    "name": "La Cantina de San Angel",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/cantina-de-san-angel/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-la-creperie-de-paris-breakfast",
-    "name": "La Crêperie de Paris (Breakfast)",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/creperie-de-paris/menus/breakfast/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-la-hacienda-de-san-angel",
-    "name": "La Hacienda de San Angel",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/hacienda-de-san-angel/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-le-cellier-steakhouse-lunch",
-    "name": "Le Cellier Steakhouse (Lunch)",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/le-cellier-steakhouse/menus/lunch/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-le-cellier-steakhouse-dinner",
-    "name": "Le Cellier Steakhouse (Dinner)",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/le-cellier-steakhouse/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-les-halles-boulangerie-patisserie",
-    "name": "Les Halles Boulangerie-Patisserie",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/les-halles-boulangerie-patisserie/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-lotus-blossom-cafe",
-    "name": "Lotus Blossom Café",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/lotus-blossom-cafe/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-nine-dragons-restaurant-lunch",
-    "name": "Nine Dragons Restaurant (Lunch)",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/nine-dragons-restaurant/menus/lunch/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-nine-dragons-restaurant-dinner",
-    "name": "Nine Dragons Restaurant (Dinner)",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/nine-dragons-restaurant/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-oasis-sweets-and-sips",
-    "name": "Oasis Sweets & Sips",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/oasis-sweets-sips/menus/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-pizza-al-taglio",
-    "name": "Pizza al Taglio",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/pizza-taglio/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "epcot-regal-eagle-smokehouse",
-    "name": "Regal Eagle Smokehouse",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/regal-eagle-smokehouse/menus/lunch-and-dinner/",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/sommerfest/menus/lunch-and-dinner/",
     "added": [],
     "removed": [
-      "— Apple Pie Gelato Shake with Moonshine",
-      "— Apple Pie Gelato Shake"
+      "— Zwiebelkuchen",
+      "— Cinnamon Pretzel Cold Brew"
     ]
   },
   {
-    "id": "epcot-rose-and-crown-dining-room",
-    "name": "Rose & Crown Dining Room",
+    "id": "epcot-space-220-lounge-lunch",
+    "name": "Space 220 Lounge (Lunch)",
     "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/rose-and-crown-dining-room/menus/dinner/",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/space-220-lounge/menus/lunch/",
     "error": "Navigation timeout of 90000 ms exceeded"
   },
   {
-    "id": "epcot-san-angel-inn-restaurante-lunch",
-    "name": "San Angel Inn Restaurante (Lunch)",
+    "id": "epcot-space-220-restaurant-lunch",
+    "name": "Space 220 Restaurant (Lunch)",
     "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/san-angel-inn-restaurante/menus/lunch/",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/space-220/menus/lunch/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-space-220-restaurant-dinner",
+    "name": "Space 220 Restaurant (Dinner)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/space-220/menus/dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-spice-road-table",
+    "name": "Spice Road Table",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/spice-road-table/menus/dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-sunshine-seasons-breakfast",
+    "name": "Sunshine Seasons (Breakfast)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/sunshine-seasons/menus/breakfast/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-sunshine-seasons-lunch",
+    "name": "Sunshine Seasons (Lunch)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/sunshine-seasons/menus/lunch/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-sunshine-seasons-snack",
+    "name": "Sunshine Seasons (Snack)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/sunshine-seasons/menus/snack/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-takumi-tei",
+    "name": "Takumi-Tei",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/takumi-tei-restaurant/menus/dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-teppan-edo-lunch",
+    "name": "Teppan Edo (Lunch)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/teppan-edo/menus/lunch/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-teppan-edo-dinner",
+    "name": "Teppan Edo (Dinner)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/teppan-edo/menus/dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-tutto-gusto-wine-cellar",
+    "name": "Tutto Gusto Wine Cellar",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/tutto-gusto-wine-cellar/menus/bar-%E2%80%93-lounge/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-tutto-italia-ristorante-lunch",
+    "name": "Tutto Italia Ristorante (Lunch)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/tutto-italia-ristorante/menus/lunch/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-tutto-italia-ristorante-dinner",
+    "name": "Tutto Italia Ristorante (Dinner)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/tutto-italia-ristorante/menus/dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-via-napoli-lunch",
+    "name": "Via Napoli Ristorante e Pizzeria (Lunch)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/via-napoli/menus/lunch/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "epcot-via-napoli-dinner",
+    "name": "Via Napoli Ristorante e Pizzeria (Dinner)",
+    "park": "EPCOT",
+    "url": "https://disneyworld.disney.go.com/dining/epcot/via-napoli/menus/dinner/",
+    "error": "Navigation timeout of 90000 ms exceeded"
+  },
+  {
+    "id": "eu-comet-dogs",
+    "name": "Comet Dogs",
+    "park": "Epic Universe",
+    "url": "https://www.universalorlando.com/web/en/us/things-to-do/dining/comet-dogs/menu.html",
     "added": [
-      "— Cóctel de Camarón"
+      "This Changes Everything",
+      "Things To Do",
+      "9 of 29 Results 9 of 29 Results Clear Filters",
+      "9 of 29 Results",
+      "Atlantic",
+      "Bar Moonshine™",
+      "Bar Zenith",
+      "The Burning Blade Tavern",
+      "The Burning Blade Tavern Pick Up",
+      "Café L’air De La Sirène™",
+      "CelesTiki",
+      "Das Stakehaus",
+      "De Lacey's Cottage"
     ],
     "removed": [
-      "— Churrasco* **",
-      "— Cocktail de Camaron* **"
+      "— This page has rolled out.",
+      "Explore the Parks",
+      "Universal Islands of Adventure",
+      "— Universal Islands of Adventure",
+      "Universal Studios Florida",
+      "— Universal Studios Florida",
+      "Universal Volcano Bay",
+      "— Universal Volcano Bay",
+      "Universal CityWalk",
+      "— Universal CityWalk",
+      "The Wizarding World of Harry Potter™",
+      "— The Wizarding World of Harry Potter™",
+      "— Explore Popular Pages",
+      "Homepage",
+      "— Homepage",
+      "Deals & Specials",
+      "— Deals & Specials",
+      "Tickets",
+      "— Tickets",
+      "Vacation Packages",
+      "— Vacation Packages",
+      "Rides & Attractions",
+      "— Rides & Attractions",
+      "Hotels",
+      "— Hotels"
     ]
-  },
-  {
-    "id": "epcot-san-angel-inn-restaurante-dinner",
-    "name": "San Angel Inn Restaurante (Dinner)",
-    "park": "EPCOT",
-    "url": "https://disneyworld.disney.go.com/dining/epcot/san-angel-inn-restaurante/menus/dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
   }
 ]
