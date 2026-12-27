@@ -1,57 +1,13 @@
 [
   {
-    "id": "tl-lowtide-lous",
-    "name": "Lowtide Lou's",
-    "park": "Typhoon Lagoon",
-    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/low-tide-lou/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "tl-surf-doggies",
-    "name": "Surf Doggies",
-    "park": "Typhoon Lagoon",
-    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/surf-doggies/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "tl-typhoon-tillys",
-    "name": "Typhoon Tilly's",
-    "park": "Typhoon Lagoon",
-    "url": "https://disneyworld.disney.go.com/dining/typhoon-lagoon/typhoon-tilly/menus/lunch-and-dinner/",
-    "error": "Navigation timeout of 90000 ms exceeded"
-  },
-  {
-    "id": "usf-dreamworks-imagination-cafe",
-    "name": "DreamWorks Imagination Cafe",
+    "id": "usf-today-cafe",
+    "name": "TODAY Cafe",
     "park": "Universal Studios Florida",
-    "url": "https://www.universalorlando.com/web/en/us/things-to-do/dining/dreamworks-imagination-cafe/menu.html",
-    "added": [
-      "Coca-Cola® Freestyle®",
-      "ICEE®",
-      "Bottled Water",
-      "Frozen Slush with Alcohol"
-    ],
+    "url": "https://www.universalorlando.com/web/en/us/things-to-do/dining/today-cafe/menu.html",
+    "added": [],
     "removed": [
-      "Coca-Cola® Freestyle®4.79",
-      "ICEE®6.50",
-      "Bottled Water4.25",
-      "Monster Energy®5.79",
-      "Canned Beer11.00 - 13.25",
-      "Frozen Slush with Alcohol17.00"
-    ]
-  },
-  {
-    "id": "usf-schwabs-pharmacy",
-    "name": "Schwab's Pharmacy",
-    "park": "Universal Studios Florida",
-    "url": "https://www.universalorlando.com/web/en/us/things-to-do/dining/schwabs-pharmacy/menu.html",
-    "added": [
-      "Regular or Large"
-    ],
-    "removed": [
-      "Reg 8.49 Lrg 9.49",
-      "Reg 8.49",
-      "Lrg 9.49"
+      "Summer Beet Salad",
+      "roasted beets, field greens, arugula, orange, burrata, citrus vinaigrette, toasted pistachios, fennel"
     ]
   }
 ]
