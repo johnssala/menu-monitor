@@ -1,29 +1,69 @@
 [
   {
-    "id": "dca-ghirardelli-soda-fountain-and-chocolate-shop",
-    "name": "Ghirardelli Soda Fountain and Chocolate Shop",
+    "id": "dca-smokejumpers-grill-lunch-and-dinner",
+    "name": "Smokejumpers Grill (Lunch & Dinner)",
     "park": "Disney California Adventure",
-    "url": "https://disneyworld.disney.go.com/dining/disney-springs/ghirardelli-soda-fountain/menus/snack/",
-    "error": "Navigation timeout of 90000 ms exceeded"
+    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/smokejumpers-grill/menus/lunch-and-dinner/",
+    "added": [
+      "— French Toast Sticks",
+      "— Breakfast Sandwich",
+      "— Classic Breakfast Burrito",
+      "— Chorizo Burrito",
+      "— Breakfast Seasoned Fries",
+      "— Bacon",
+      "— Sausage Patty",
+      "— Fried Egg",
+      "— Hash Browns",
+      "— Molcajete Salsa",
+      "— Kids' Breakfast Sandwich",
+      "— Simply Orange®",
+      "— Fish/Shellfish Chorizo Breakfast Burrito"
+    ],
+    "removed": [
+      "— Loaded Pulled Pork Fries",
+      "— Strawberry Summer Salad",
+      "— Fried Pickles",
+      "— Chipotle BBQ Bacon Double Cheeseburger",
+      "— Double Cheeseburger",
+      "— Spicy Chicken Sandwich",
+      "— Grilled Chicken Sandwich",
+      "— Chicken Tenders",
+      "— Double Impossible™ Cheeseburger",
+      "— Fries",
+      "— Onion Rings",
+      "— Double Basecamp Burger",
+      "— Chocolate Shake",
+      "— Vanilla Shake"
+    ]
   },
   {
-    "id": "dca-pym-test-kitchen-breakfast",
-    "name": "Pym Test Kitchen (Breakfast)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/pym-test-kitchen/menus/breakfast/",
+    "id": "dl-galactic-grill-lunch-and-dinner",
+    "name": "Galactic Grill (Lunch & Dinner)",
+    "park": "Disneyland Park",
+    "url": "https://disneyland.disney.go.com/dining/disneyland/galactic-grill/menus/lunch-and-dinner/",
     "added": [
-      "— Doomstadt Throne Bucket [Coming Soon]"
+      "— Chicken Tenders & Waffles",
+      "— American Breakfast Burrito",
+      "— Seasonal Fruit",
+      "— Soy Chorizo Country Breakfast Burrito",
+      "— Bacon",
+      "— Sausage",
+      "— Hash Brown",
+      "— Seasoned Breakfast Potatoes",
+      "— Mini Meteor Pancake Kids Meal"
     ],
-    "removed": []
-  },
-  {
-    "id": "dca-pym-test-kitchen-lunch-and-dinner",
-    "name": "Pym Test Kitchen (Lunch & Dinner)",
-    "park": "Disney California Adventure",
-    "url": "https://disneyland.disney.go.com/dining/disney-california-adventure/pym-test-kitchen/menus/lunch-and-dinner/",
-    "added": [
-      "— Doomstadt Throne Bucket [Coming Soon]"
-    ],
-    "removed": []
+    "removed": [
+      "— Merry Cranberry Crispy Chicken Sandwich",
+      "— Steakhouse Burger",
+      "— The Tenderverse",
+      "— Cheeseburger Constellation",
+      "— Galaxy Fish & Chips",
+      "— Grilled Chicken Salad",
+      "— Chopped Salad",
+      "— Galactic Cargo Fries",
+      "— Dill Pickle",
+      "— Kids' Hamburger",
+      "— Macaroni and Cheese"
+    ]
   }
 ]
